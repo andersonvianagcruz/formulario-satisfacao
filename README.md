@@ -19,12 +19,6 @@ Aplicação web desenvolvida com HTML, CSS e JavaScript para coleta de feedback 
 - JavaScript
 - [EmailJS](https://www.emailjs.com/)
 
-## 📸 Demonstração
-
-| Formulário preenchido | Envio confirmado | E-mail recebido |
-|---|---|---|
-| ![Tela do formulário](imagens/tela1.png) | ![Confirmação de envio](imagens/tela2.png) | ![E-mail recebido](imagens/email.png) |
-
 ## 🚀 Como executar
 
 1. Clone o repositório
