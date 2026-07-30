@@ -2,7 +2,7 @@
 
 Aplicação web desenvolvida com HTML, CSS e JavaScript para coleta de feedback de clientes, com envio automático por e-mail.
 
-🔗 **Demo ao vivo:** _(https://andersonvianagcruz.github.io/formulario-satisfacao/)_
+🔗 **Demo ao vivo:** [andersonvianagcruz.github.io/formulario-satisfacao](https://andersonvianagcruz.github.io/formulario-satisfacao/)
 
 ## ✨ Funcionalidades
 
@@ -21,18 +21,18 @@ Aplicação web desenvolvida com HTML, CSS e JavaScript para coleta de feedback 
 
 ## 📸 Demonstração
 
-| Formulário | Avaliação selecionada | E-mail recebido |
+| Formulário preenchido | Envio confirmado | E-mail recebido |
 |---|---|---|
-| ![Tela do formulário](imagens/tela1.png) | ![Avaliação selecionada](imagens/tela2.png) | ![E-mail recebido](imagens/email.png) |
+| ![Tela do formulário](imagens/tela1.png) | ![Confirmação de envio](imagens/tela2.png) | ![E-mail recebido](imagens/email.png) |
 
 ## 🚀 Como executar
 
 1. Clone o repositório
    ```bash
-   git clone https://github.com/seu-usuario/formulario-feedback.git
+   git clone https://github.com/andersonvianagcruz/formulario-satisfacao.git
    ```
 2. Abra o arquivo `index.html` no navegador (ou use a extensão Live Server no VS Code)
 
 ## 👤 Autor
 
-**Anderson Viana** 
+**Anderson Viana**
