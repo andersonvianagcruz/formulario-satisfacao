@@ -2,7 +2,7 @@
 
 Aplicação web desenvolvida com HTML, CSS e JavaScript para coleta de feedback de clientes, com envio automático por e-mail.
 
-🔗 **Demo ao vivo:** _(adicione aqui o link do GitHub Pages depois de publicar)_
+🔗 **Demo ao vivo:** _(https://andersonvianagcruz.github.io/formulario-satisfacao/)_
 
 ## ✨ Funcionalidades
 
