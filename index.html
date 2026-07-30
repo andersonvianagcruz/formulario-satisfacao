@@ -1,0 +1,51 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <title>Formulario de Satisfação</title>
+    </head>
+    <body>
+        <header>
+            <section class="section">
+            <div class="container">
+            <main class="main">
+            <h4 class="t2">COMPARTILHE SEU FEEDBACK CONOSCO</h4>
+
+            <h1 class="t1">Como você avalia o atendimento?</h1>
+
+            <h4 class="t3">Sua opinião ajuda a melhorar cada detalhe da nossa entrega. Escolha uma opção e conte o que podemos fazer melhor.</h3>
+            
+            <div class="opcoes">
+            <button class="buttom">Ruim, estou insatisfeito</button>
+            <button class="buttom">Bom, estou satisfeito</button>
+            </div>
+
+            <h4 class="t4">O que motivou sua avaliação?</h4>
+
+                        
+            <textarea class="comentario", id="comentario", cols="100" rows="10" , placeholder="Conte para nós o que foi positivo ou como podemos melhorar"></textarea>
+            <p></p>
+            <button class="bottom-enviar" , id="enviar">Enviar</button>
+            </div>
+
+
+            </section>
+            </main>
+        </header>
+
+
+
+
+        <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+        </script>
+
+        <script>
+        emailjs.init("DE7vGx9biCLp_icWM");
+        </script>
+
+        <script src="script.js"></script>
+    </body>
+</html>
