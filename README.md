@@ -35,4 +35,4 @@ Aplicação web desenvolvida com HTML, CSS e JavaScript para coleta de feedback 
 
 ## 👤 Autor
 
-**Anderson Viana**
+**Anderson Viana** 
